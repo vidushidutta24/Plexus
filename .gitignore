@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+node_modules/
+dist/
+.vite/
+.playwright-mcp/
+tmp/
+*.log
+trace*.json
+
+# Secrets & API Keys
+*.key
+*api_key*
+*apikey*
+.env
+.env.local
+.env.*
+!.env.example
